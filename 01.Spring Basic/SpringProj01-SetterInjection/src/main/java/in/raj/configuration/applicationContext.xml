@@ -12,4 +12,5 @@
     <context:component-scan base-package="in.raj.sbeans"/>
 
     <bean id="ldt" class="java.time.LocalDateTime" factory-method="now" />
+    <bean id="date" class="java.util.Date"/>
 </beans>
