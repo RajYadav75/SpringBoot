@@ -14,7 +14,7 @@ public class WishMessageGenerator {
 
     //Setter method of Setter Injection
     @Autowired
-    public void setLdt(LocalDateTime ldt) {
+    public void setDateTime(LocalDateTime ldt) {
         this.ldt = ldt;
     }
     @Autowired
