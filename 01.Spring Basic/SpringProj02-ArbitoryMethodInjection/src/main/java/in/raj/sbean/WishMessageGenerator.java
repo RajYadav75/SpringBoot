@@ -17,9 +17,9 @@ public class WishMessageGenerator {
         this.dateTime = dateTime;
     }
     @Autowired
-    public void setupDataForDate(Date date){
+    public void setupDataForDate(Date dt){
         System.out.println("WishMessageGenerator.setupDataForDate()");
-        this.date = date;
+        this.date = dt;
     }
 
     public String generateWishMsg(String user){
