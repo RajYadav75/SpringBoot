@@ -1,5 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fa65a95b-cc8d-4cd0-b4c1-80678acff014" name="Changes" comment="SeasonFinder App" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "RajYadav75"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/RajYadav75/SpringBoot.git",
+    "accountId": "eff2cc5a-3733-4086-ad5c-ea82c6881cc4"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1435877095465927" />
+      <entry key="MS500" value="1.7416722853896451" />
+      <entry key="S2" value="2.8886618095262944" />
+      <entry key="S5" value="3.8499017479747586" />
+      <entry key="S10" value="4.354518882607854" />
+      <entry key="S30" value="4.966290843391775" />
+      <entry key="S60" value="5.998344492921422" />
+      <entry key="M2" value="7.6878130670488565" />
+      <entry key="M5" value="9.768566360758058" />
+      <entry key="M10" value="10.775155300070224" />
+      <entry key="M15" value="11.156900645139247" />
+      <entry key="M30" value="11.564557100321597" />
+      <entry key="H1" value="11.778682562513216" />
+      <entry key="H2" value="11.888426449469495" />
+      <entry key="H4" value="11.943982505287421" />
+      <entry key="D1" value="11.990631534267605" />
+      <entry key="W1" value="11.99866085651786" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.586264357582085E-188" />
+      <entry key="MS500" value="3.24338864216724E-38" />
+      <entry key="S2" value="4.72268142460794E-10" />
+      <entry key="S5" value="2.554916354630066E-4" />
+      <entry key="S10" value="0.024596617329701514" />
+      <entry key="S30" value="0.7350244582243743" />
+      <entry key="S60" value="2.085801221440972" />
+      <entry key="M2" value="3.9909156367281597" />
+      <entry key="M5" value="6.3495158689700775" />
+      <entry key="M10" value="7.528167217084949" />
+      <entry key="M15" value="7.9824306387181485" />
+      <entry key="M30" value="8.471988245008742" />
+      <entry key="H1" value="8.730978416262639" />
+      <entry key="H2" value="8.864208111157714" />
+      <entry key="H4" value="8.931780316881442" />
+      <entry key="D1" value="8.98858479182874" />
+      <entry key="W1" value="8.99836814364487" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9592959331321236" />
+      <entry key="MS500" value="1.1397926082202963" />
+      <entry key="S2" value="2.422869122593174" />
+      <entry key="S5" value="3.594727570814209" />
+      <entry key="S10" value="4.234104591733565" />
+      <entry key="S30" value="5.626681448670783" />
+      <entry key="S60" value="8.018462271261884" />
+      <entry key="M2" value="11.619489838530134" />
+      <entry key="M5" value="16.078803409832496" />
+      <entry key="M10" value="18.279473243181968" />
+      <entry key="M15" value="19.122322635333738" />
+      <entry key="M30" value="20.02743594066783" />
+      <entry key="H1" value="20.50494477698839" />
+      <entry key="H2" value="20.75023473543431" />
+      <entry key="H4" value="20.874552305195348" />
+      <entry key="D1" value="20.97901308550807" />
+      <entry key="W1" value="20.996999929161873" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="3OBacKEkp7j4atTHlBCwsZkAN97" />
-  <component name="PropertiesComponent">{}</component>
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.MainApp.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Coding/Java/SpringBoot/01.Spring Basic/SpringProj10-SeasonFinder/src/main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Coding\Java\SpringBoot\01.Spring Basic\SpringProj10-SeasonFinder\src\main" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fa65a95b-cc8d-4cd0-b4c1-80678acff014" name="Changes" comment="" />
+      <created>1798619491942</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798619491942</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="SeasonFinder App" />
+    <option name="LAST_COMMIT_MESSAGE" value="SeasonFinder App" />
+  </component>
 </project>

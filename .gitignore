@@ -1,0 +1,1 @@
+Set-Content -Path .gitignore -Encoding ascii -Value ".idea/", "*.iml", "target/"
