@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- enable  component scanning to recognize  user-defined @Component classes as spring beans -->
+    <context:component-scan base-package="in.raj.sbean"/>
+
+    <bean id="ldt" class="java.time.LocalDateTime" factory-method="now" />
+    <bean id="ldt1" class="java.time.LocalDateTime"  factory-method="of">
+        <constructor-arg name="year" value="2026"/>
+        <constructor-arg name="month" value="12"/>
+        <constructor-arg name="dayOfMonth" value="30"/>
+        <constructor-arg name="hour" value="16"/>
+        <constructor-arg name="minute" value="50"/>
+        <constructor-arg name="second" value="20"/>
+    </bean>
+
+    <bean id="ldt2" class="java.time.LocalDateTime"  factory-method="of"   >
+        <constructor-arg name="year" value="2021"/>
+        <constructor-arg name="month" value="11"/>
+        <constructor-arg name="dayOfMonth" value="25"/>
+        <constructor-arg name="hour" value="10"/>
+        <constructor-arg name="minute" value="40"/>
+        <constructor-arg name="second" value="21"/>
+    </bean>
+</beans>
