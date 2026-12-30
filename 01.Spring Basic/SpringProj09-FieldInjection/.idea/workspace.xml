@@ -1,5 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0f330c13-1060-4043-b2e7-f286e6c94226" name="Changes" comment="Field Injection" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "RajYadav75"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/RajYadav75/SpringBoot.git",
+    "accountId": "eff2cc5a-3733-4086-ad5c-ea82c6881cc4"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0008707887876125" />
+      <entry key="MS500" value="1.34352641944113" />
+      <entry key="S2" value="2.619453418273768" />
+      <entry key="S5" value="3.436798704175872" />
+      <entry key="S10" value="3.9992438484391784" />
+      <entry key="S30" value="4.9039399632824345" />
+      <entry key="S60" value="5.500199373608838" />
+      <entry key="M2" value="6.046799674175519" />
+      <entry key="M5" value="6.5481730574010335" />
+      <entry key="M10" value="6.759771876722837" />
+      <entry key="M15" value="6.836441874320392" />
+      <entry key="M30" value="6.916457673691567" />
+      <entry key="H1" value="6.9577763278891345" />
+      <entry key="H2" value="6.978773539166857" />
+      <entry key="H4" value="6.9893579239047146" />
+      <entry key="D1" value="6.998222298116029" />
+      <entry key="W1" value="6.999745943865097" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.496287366842307E-89" />
+      <entry key="S2" value="2.0793732586181815E-22" />
+      <entry key="S5" value="4.626478194686612E-9" />
+      <entry key="S10" value="1.4246902849245925E-4" />
+      <entry key="S30" value="0.1495936859066702" />
+      <entry key="S60" value="0.8622287011798219" />
+      <entry key="M2" value="2.0746805822546546" />
+      <entry key="M5" value="3.5162339746086047" />
+      <entry key="M10" value="4.192852673618389" />
+      <entry key="M15" value="4.446243236028542" />
+      <entry key="M30" value="4.714981739639435" />
+      <entry key="H1" value="4.8553954860189625" />
+      <entry key="H2" value="4.927166148641561" />
+      <entry key="H4" value="4.963449194611836" />
+      <entry key="D1" value="4.993889520833329" />
+      <entry key="W1" value="4.999126615880183" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9467412843711875" />
+      <entry key="MS500" value="1.319821450501182" />
+      <entry key="S2" value="2.605879070709929" />
+      <entry key="S5" value="3.429815509666891" />
+      <entry key="S10" value="3.9953253860808546" />
+      <entry key="S30" value="5.043232948535509" />
+      <entry key="S60" value="6.334840460235713" />
+      <entry key="M2" value="8.087777689963454" />
+      <entry key="M5" value="10.041218146761906" />
+      <entry key="M10" value="10.93872327603869" />
+      <entry key="M15" value="11.272839172151969" />
+      <entry key="M30" value="11.626209040687458" />
+      <entry key="H1" value="11.810476187883184" />
+      <entry key="H2" value="11.904571300052996" />
+      <entry key="H4" value="11.952117721808156" />
+      <entry key="D1" value="11.991996191813369" />
+      <entry key="W1" value="11.998856023695716" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="3OBa7Y5e9EGfJUHmSqxbdjQXanM" />
-  <component name="PropertiesComponent">{}</component>
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.MainApp.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Coding/Java/SpringBoot/01.Spring Basic/SpringProj09-FieldInjection/src/main",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Coding\Java\SpringBoot\01.Spring Basic\SpringProj09-FieldInjection\src\main" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0f330c13-1060-4043-b2e7-f286e6c94226" name="Changes" comment="" />
+      <created>1798619247180</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798619247180</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Field Injection" />
+    <option name="LAST_COMMIT_MESSAGE" value="Field Injection" />
+  </component>
 </project>
