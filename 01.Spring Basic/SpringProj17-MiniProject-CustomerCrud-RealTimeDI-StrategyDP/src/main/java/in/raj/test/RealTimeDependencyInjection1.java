@@ -40,7 +40,7 @@ public class RealTimeDependencyInjection1 {
             System.out.println(result);
         }catch(SQLException se) {
             if(se.getErrorCode()==12899)  //SQLError code
-                System.out.println("Problem with colum size");
+                System.out.println("Problem with column size");
             else {
                 System.out.println("One or another Db problem");
             }
